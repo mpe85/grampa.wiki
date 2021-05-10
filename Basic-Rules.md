@@ -1,0 +1,25 @@
+# Basic Rules
+
+## Sequence
+
+The sequence rule calls all its child rules in the order they were passed to the sequence rule. It is successful if all child rules are successful. If at least one child rule fails, the sequence rule fails. A sequence rule with no child rules always succeeds.
+A sequence rule may be constructed by calling one of the overloaded `sequence` functions, the infix function `and` or the operator function `plus`.
+```Kotlin
+sequence(rule1, rule2, rule3)
+sequence(listOf((rule1, rule2, rule3))
+rule1 and rule2 and rule3
+rule1 + rule2 + rule3
+```
+Note that both the `and` function and the `plus` function can generate only a sequence rule with exactly two child rules, namely with its left and its right operands. This means for example `rule1 and rule2 and rule3` is equivalent to `sequence(sequence(rule1, rule2), rule3)`.
+
+## Choice
+
+The choice rule calls its child rules one by one until one child rule succeeds. This means that if a choice rule has multiple child rules that are successful, then the first successful rule is chosen. Only if all child rules fail, the choice rule fails. A choice rule without any child rules always succeeds.
+A choice rule may be constructed by calling one of the overloaded `choice` functions, or the infix function `or`.
+
+```Kotlin
+choice(rule1, rule2, rule3)
+choice(listOf((rule1, rule2, rule3))
+rule1 or rule2 or rule3
+```
+Note that `or` function can generate only a choice rule with exactly two child rules, namely with its left and its right operand. This means for example `rule1 or rule2 or rule3` is equivalent to `choice(choice(rule1, rule2), rule3)`.
