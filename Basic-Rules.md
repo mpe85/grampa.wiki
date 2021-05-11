@@ -26,9 +26,12 @@ Note that `or` function can generate only a choice rule with exactly two child r
 
 ## Optional
 
+The optional rule has exactly one child rule. Regardless of whether the child rule succeeds or fails, in both cases the optional rule succeeds.
+An optional rule may be created using the `optional` function or alternatively using the range `0..1` in conjunction with the operator function `times`.
+
 ```Kotlin
 optional(rule)
-max(1) * rule
+(0..1) * rule
 ```
 
 ## Zero or More
