@@ -27,14 +27,18 @@ Note that `or` function can generate only a choice rule with exactly two child r
 ## Optional
 
 The optional rule has exactly one child rule. Regardless of whether the child rule succeeds or fails, in both cases the optional rule succeeds.
-An optional rule may be created using the `optional` function or alternatively using the range `0..1` in conjunction with the operator function `times`.
+An optional rule may be created using the `optional` function or alternatively using the range `0..1` or `max(1)` in conjunction with the operator function `times`.
 
 ```Kotlin
 optional(rule)
 (0..1) * rule
+max(1) * rule
 ```
 
 ## Zero or More
+
+The zero-or-more rule has exactly one child rule. It tries to apply its child rule repeatedly until it fails. However, it does not matter how many times the child rule was finally executed, in all cases the zero-or-more rule is successful.
+A zero-or-more rule may be created using the `zeroOrMore` function or alternatively using the unbounded range `min(0)` in conjunction with the operator function `times`.
 
 ```Kotlin
 zeroOrMore(rule)
@@ -42,6 +46,9 @@ min(0) * rule
 ```
 
 ## One or More
+
+The one-or-more rule has exactly one child rule. It tries to apply its child rule repeatedly until it fails. However, the one-or-more rule succeeds if its child rule could be successfully executed at least one time.
+A one-or-more rule may be created using the `oneOrMore` function or alternatively using the unbounded range `min(1)` in conjunction with the operator function `times`.
 
 ```Kotlin
 oneOrMore(rule)
