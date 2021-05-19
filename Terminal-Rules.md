@@ -60,9 +60,29 @@ ignoreCase('a')
 
 ## Character Range
 
-The character range rule for characters matches exactly one character from within a range of characters. It is created either by calling the `charRange` function or by calling the CharRange::toRule extension function.
+The character range rule matches exactly one character from a range of characters. It is created either by calling the `charRange` function or by calling the CharRange::toRule extension function.
 
 ```Kotlin
-range('a', 'z')
+charRange('a', 'z')
 ('a'..'z').toRule()
+```
+
+## Any of Characters
+
+The any of characters rule for matches exactly one character from a collection of characters. It is created by calling one of the overloaded `anyOfChars` functions.
+
+```Kotlin
+anyOfChars(listOf('a', 'b', 'c'))
+anyOfChars('a', 'b', 'c')
+anyOfChars("abc")
+```
+
+## None of Characters
+
+The none of characters rule for matches exactly one character that is not from a collection of characters. It is created by calling one of the overloaded `noneOfChars` functions.
+
+```Kotlin
+noneOfChars(listOf('a', 'b', 'c'))
+noneOfChars('a', 'b', 'c')
+noneOfChars("abc")
 ```
