@@ -40,3 +40,20 @@ The any code point rule matches any code point except the EOI character. It is c
 anyCodePoint()
 ```
 
+## Character
+
+The character rule matches a specific character. It is created either by calling the `char` function or by calling the Char::toRule extension function.
+
+```Kotlin
+char('a')
+'a'.toRule()
+```
+
+## Ignore Case (Character)
+
+The ignore case rule for characters matches a specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the Char::toIgnoreCaseRule extension function.
+
+```Kotlin
+ignoreCase('a')
+'a'.toIgnoreCaseRule()
+```
