@@ -32,14 +32,6 @@ The any character rule matches any character except the EOI character. It is cre
 anyChar()
 ```
 
-## Any Code Point
-
-The any code point rule matches any code point except the EOI character. It is created by calling the `anyCodePoint` function.
-
-```Kotlin
-anyCodePoint()
-```
-
 ## Character
 
 The character rule matches one specific character. It is created either by calling the `char` function or by calling the Char::toRule extension function.
@@ -69,7 +61,7 @@ charRange('a', 'z')
 
 ## Any of Characters
 
-The any of characters rule for matches exactly one character from a collection of characters. It is created by calling one of the overloaded `anyOfChars` functions.
+The any of characters rule matches exactly one character from a collection of characters. It is created by calling one of the overloaded `anyOfChars` functions.
 
 ```Kotlin
 anyOfChars(listOf('a', 'b', 'c'))
@@ -79,10 +71,65 @@ anyOfChars("abc")
 
 ## None of Characters
 
-The none of characters rule for matches exactly one character that is not from a collection of characters. It is created by calling one of the overloaded `noneOfChars` functions.
+The none of characters rule matches exactly one character that is not from a collection of characters. It is created by calling one of the overloaded `noneOfChars` functions.
 
 ```Kotlin
 noneOfChars(listOf('a', 'b', 'c'))
 noneOfChars('a', 'b', 'c')
 noneOfChars("abc")
+```
+
+## Any Code Point
+
+The any code point rule matches any code point except the EOI character. It is created by calling the `anyCodePoint` function.
+
+```Kotlin
+anyCodePoint()
+```
+
+## Code Point
+
+The code point rule matches one specific code point. It is created either by calling the `codePoint` function or by calling the Int::toRule extension function.
+
+```Kotlin
+codePoint(97)
+97.toRule()
+```
+
+## Code Point Ignore Case
+
+The code point ignore case rule matches one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the Int::toIgnoreCaseRule extension function.
+
+```Kotlin
+ignoreCase(97)
+97.toIgnoreCaseRule()
+```
+
+## Code Point Range
+
+The code point range rule matches exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the IntRange::toRule extension function.
+
+```Kotlin
+codePointRange(97, 122)
+(97..122).toRule()
+```
+
+## Any of Code Points
+
+The any of code points rule matches exactly one code point from a collection of code points. It is created by calling one of the overloaded `anyOfCodePoints` functions.
+
+```Kotlin
+anyOfCodePoints(listOf(97, 98, 99))
+anyOfCodePoints(97, 98, 99)
+anyOfCodePoints("\u0061\u0062\u0063")
+```
+
+## None of Code Points
+
+The none of code points rule matches exactly one code point that is not from a collection of code points. It is created by calling one of the overloaded `noneOfCodePoints` functions.
+
+```Kotlin
+noneOfCodePoints(listOf('a', 'b', 'c'))
+noneOfCodePoints('a', 'b', 'c')
+noneOfCodePoints("abc")
 ```
