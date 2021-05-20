@@ -131,5 +131,5 @@ The none of code points rule matches exactly one code point that is not from a c
 ```Kotlin
 noneOfCodePoints(listOf('a', 'b', 'c'))
 noneOfCodePoints('a', 'b', 'c')
-noneOfCodePoints("abc")
+noneOfCodePoints("\u0061\u0062\u0063")
 ```
