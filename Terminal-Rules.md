@@ -180,3 +180,35 @@ The strings ignore case rule matches one string from a collection of strings, ig
 ignoreCase(listOf("abc", "def", "xyz"))
 ignoreCase("abc", "def", "xyz")
 ```
+
+## ASCII
+
+The ASCII rule matches one ASCII character. It is created by calling the `ascii` function.
+
+```Kotlin
+ascii()
+```
+
+## Basic Multilingual Plane (BMP)
+
+The BMP rule matches one BMP character. See [Plane (Unicode)](https://en.wikipedia.org/wiki/Plane_(Unicode)) for detail. It is created by calling the `bmp` function.
+
+```Kotlin
+bmp()
+```
+
+## Digit
+
+The digit rule matches one digit character. It is created by calling the `digit` function.
+
+```Kotlin
+digit()
+```
+
+## Java Identifier Start
+
+The Java identifier start rule matches one character which is valid to be the first character of a Java identifier. See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail. It is created by calling the `javaIdentifierStart` function.
+
+```Kotlin
+javaIdentifierStart()
+```
