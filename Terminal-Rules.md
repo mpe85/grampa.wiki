@@ -207,8 +207,92 @@ digit()
 
 ## Java Identifier Start
 
-The Java identifier start rule matches one character which is valid to be the first character of a Java identifier. See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail. It is created by calling the `javaIdentifierStart` function.
+The Java identifier start rule matches one character which is valid to be the first character of a Java identifier.
+See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
+It is created by calling the `javaIdentifierStart` function.
 
 ```Kotlin
 javaIdentifierStart()
+```
+
+## Java Identifier Part
+
+The Java identifier part rule matches one character which is valid to be part of a Java identifier, other than the first character.
+See [java.util.Character::isJavaIdentifierPart(int)] (https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
+It is created by calling the `javaIdentifierPart` function.
+
+```Kotlin
+javaIdentifierPart()
+```
+
+## Letter
+
+The letter rule matches one letter character. It is created by calling the `letter` function.
+
+```Kotlin
+letter()
+```
+
+## Letter or Digit
+
+The letter or digit rule matches one letter or one digit character. It is created by calling the `letterOrDigit` function.
+
+```Kotlin
+letterOrDigit()
+```
+
+## Printable
+
+The printable or digit rule matches one printable character. It is created by calling the `printable` function.
+
+```Kotlin
+printable()
+```
+
+## Space Character
+
+The space character rule matches one space character. It is created by calling the `spaceChar` function.
+
+```Kotlin
+spaceChar()
+```
+
+## Whitespace
+
+The whitespace rule matches one whitespace character. It is created by calling the `whitespace` function.
+
+```Kotlin
+whitespace()
+```
+
+## Whitespace
+
+The whitespace rule matches one whitespace character. It is created by calling the `whitespace` function.
+
+```Kotlin
+whitespace()
+```
+
+## Carriage Return
+
+The carriage return rule exactly matches the `\r` character. It is created by calling the `cr` function.
+
+```Kotlin
+cr()
+```
+
+## Line Feed
+
+The line feed rule exactly matches the `\n` character. It is created by calling the `lf` function.
+
+```Kotlin
+lf()
+```
+
+## Carriage Return Line Feed
+
+The carriage return line feed rule exactly matches the `\r` character followed by the `\n` character. It is created by calling the `crlf` function.
+
+```Kotlin
+crlf()
 ```
