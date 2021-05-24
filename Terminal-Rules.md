@@ -34,7 +34,7 @@ anyChar()
 
 ## Character
 
-The character rule matches one specific character. It is created either by calling the `char` function or by calling the Char::toRule extension function.
+The character rule matches one specific character. It is created either by calling the `char` function or by calling the `Char::toRule` extension function.
 
 ```Kotlin
 char('a')
@@ -43,7 +43,7 @@ char('a')
 
 ## Character Ignore Case
 
-The character ignore case rule matches one specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the Char::toIgnoreCaseRule extension function.
+The character ignore case rule matches one specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Char::toIgnoreCaseRule` extension function.
 
 ```Kotlin
 ignoreCase('a')
@@ -52,7 +52,7 @@ ignoreCase('a')
 
 ## Character Range
 
-The character range rule matches exactly one character from a range of characters. It is created either by calling the `charRange` function or by calling the CharRange::toRule extension function.
+The character range rule matches exactly one character from a range of characters. It is created either by calling the `charRange` function or by calling the `CharRange::toRule` extension function.
 
 ```Kotlin
 charRange('a', 'z')
@@ -89,7 +89,7 @@ anyCodePoint()
 
 ## Code Point
 
-The code point rule matches one specific code point. It is created either by calling the `codePoint` function or by calling the Int::toRule extension function.
+The code point rule matches one specific code point. It is created either by calling the `codePoint` function or by calling the `Int::toRule` extension function.
 
 ```Kotlin
 codePoint(97)
@@ -98,7 +98,7 @@ codePoint(97)
 
 ## Code Point Ignore Case
 
-The code point ignore case rule matches one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the Int::toIgnoreCaseRule extension function.
+The code point ignore case rule matches one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Int::toIgnoreCaseRule` extension function.
 
 ```Kotlin
 ignoreCase(97)
@@ -107,7 +107,7 @@ ignoreCase(97)
 
 ## Code Point Range
 
-The code point range rule matches exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the IntRange::toRule extension function.
+The code point range rule matches exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the `IntRange::toRule` extension function.
 
 ```Kotlin
 codePointRange(97, 122)
@@ -132,4 +132,51 @@ The none of code points rule matches exactly one code point that is not from a c
 noneOfCodePoints(listOf('a', 'b', 'c'))
 noneOfCodePoints('a', 'b', 'c')
 noneOfCodePoints("\u0061\u0062\u0063")
+```
+
+## String
+
+The string rule matches one specific string. It is created by calling the `string` function or by calling the `String::toRule` extension function.
+
+```Kotlin
+string("abc")
+"abc".toRule()
+```
+
+## String Ignore Case
+
+The string ignore case rule matches one specific string, ignoring the case of each individual character. It is created by calling the `ignoreCase` function or by calling the `String::toIgnoreCaseRule` extension function.
+
+```Kotlin
+ignoreCase("abc")
+"abc".toIgnoreCaseRule()
+```
+
+## Regular Expression (Regex)
+
+The regular expression rule matches a given regular expression.
+See [https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html) for detail.
+It is created by calling the `regex` function or by calling the `String::toRegexRule` extension function.
+
+```Kotlin
+regex("[abc]{3}")
+"[abc]{3}".toRegexRule()
+```
+
+## Strings
+
+The strings rule matches one string from a collection of strings. It is created by calling one of the overloaded `strings` functions.
+
+```Kotlin
+strings(listOf("abc", "def", "xyz"))
+strings("abc", "def", "xyz")
+```
+
+## Strings Ignore Case
+
+The strings ignore case rule matches one string from a collection of strings, ignoring the case of each individual character. It is created by calling one of the overloaded `ignoreCase` functions.
+
+```Kotlin
+ignoreCase(listOf("abc", "def", "xyz"))
+ignoreCase("abc", "def", "xyz")
 ```
