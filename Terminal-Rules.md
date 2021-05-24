@@ -155,7 +155,7 @@ ignoreCase("abc")
 ## Regular Expression (Regex)
 
 The regular expression rule matches a given regular expression.
-See [https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html](java.util.regex.Pattern) documentation for detail.
+See the [java.util.regex.Pattern](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html) documentation for detail.
 It is created by calling the `regex` function or by calling the `String::toRegexRule` extension function.
 
 ```Kotlin
