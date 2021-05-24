@@ -18,7 +18,7 @@ never()
 
 ## End of Input
 
-The end of input rule matches the special EOI character. It is created by calling the `eoi` function.
+The end of input rule consumes the special EOI character. It is created by calling the `eoi` function.
 
 ```Kotlin
 eoi()
@@ -26,7 +26,7 @@ eoi()
 
 ## Any Character
 
-The any character rule matches any character except the EOI character. It is created by calling the `anyChar` function.
+The any character rule consumes any character except the EOI character. It is created by calling the `anyChar` function.
 
 ```Kotlin
 anyChar()
@@ -34,7 +34,7 @@ anyChar()
 
 ## Character
 
-The character rule matches one specific character. It is created either by calling the `char` function or by calling the `Char::toRule` extension function.
+The character rule consumes one specific character. It is created either by calling the `char` function or by calling the `Char::toRule` extension function.
 
 ```Kotlin
 char('a')
@@ -43,7 +43,7 @@ char('a')
 
 ## Character Ignore Case
 
-The character ignore case rule matches one specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Char::toIgnoreCaseRule` extension function.
+The character ignore case rule consumes one specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Char::toIgnoreCaseRule` extension function.
 
 ```Kotlin
 ignoreCase('a')
@@ -52,7 +52,7 @@ ignoreCase('a')
 
 ## Character Range
 
-The character range rule matches exactly one character from a range of characters. It is created either by calling the `charRange` function or by calling the `CharRange::toRule` extension function.
+The character range rule consumes exactly one character from a range of characters. It is created either by calling the `charRange` function or by calling the `CharRange::toRule` extension function.
 
 ```Kotlin
 charRange('a', 'z')
@@ -61,7 +61,7 @@ charRange('a', 'z')
 
 ## Any of Characters
 
-The any of characters rule matches exactly one character from a collection of characters. It is created by calling one of the overloaded `anyOfChars` functions.
+The any of characters rule consumes exactly one character from a collection of characters. It is created by calling one of the overloaded `anyOfChars` functions.
 
 ```Kotlin
 anyOfChars(listOf('a', 'b', 'c'))
@@ -71,7 +71,7 @@ anyOfChars("abc")
 
 ## None of Characters
 
-The none of characters rule matches exactly one character that is not from a collection of characters. It is created by calling one of the overloaded `noneOfChars` functions.
+The none of characters rule consumes exactly one character that is not from a collection of characters. It is created by calling one of the overloaded `noneOfChars` functions.
 
 ```Kotlin
 noneOfChars(listOf('a', 'b', 'c'))
@@ -81,7 +81,7 @@ noneOfChars("abc")
 
 ## Any Code Point
 
-The any code point rule matches any code point except the EOI character. It is created by calling the `anyCodePoint` function.
+The any code point rule consumes any code point except the EOI character. It is created by calling the `anyCodePoint` function.
 
 ```Kotlin
 anyCodePoint()
@@ -89,7 +89,7 @@ anyCodePoint()
 
 ## Code Point
 
-The code point rule matches one specific code point. It is created either by calling the `codePoint` function or by calling the `Int::toRule` extension function.
+The code point rule consumes one specific code point. It is created either by calling the `codePoint` function or by calling the `Int::toRule` extension function.
 
 ```Kotlin
 codePoint(97)
@@ -98,7 +98,7 @@ codePoint(97)
 
 ## Code Point Ignore Case
 
-The code point ignore case rule matches one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Int::toIgnoreCaseRule` extension function.
+The code point ignore case rule consumes one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Int::toIgnoreCaseRule` extension function.
 
 ```Kotlin
 ignoreCase(97)
@@ -107,7 +107,7 @@ ignoreCase(97)
 
 ## Code Point Range
 
-The code point range rule matches exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the `IntRange::toRule` extension function.
+The code point range rule consumes exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the `IntRange::toRule` extension function.
 
 ```Kotlin
 codePointRange(97, 122)
@@ -116,7 +116,7 @@ codePointRange(97, 122)
 
 ## Any of Code Points
 
-The any of code points rule matches exactly one code point from a collection of code points. It is created by calling one of the overloaded `anyOfCodePoints` functions.
+The any of code points rule consumes exactly one code point from a collection of code points. It is created by calling one of the overloaded `anyOfCodePoints` functions.
 
 ```Kotlin
 anyOfCodePoints(listOf(97, 98, 99))
@@ -126,7 +126,7 @@ anyOfCodePoints("\u0061\u0062\u0063")
 
 ## None of Code Points
 
-The none of code points rule matches exactly one code point that is not from a collection of code points. It is created by calling one of the overloaded `noneOfCodePoints` functions.
+The none of code points rule consumes exactly one code point that is not from a collection of code points. It is created by calling one of the overloaded `noneOfCodePoints` functions.
 
 ```Kotlin
 noneOfCodePoints(listOf('a', 'b', 'c'))
@@ -136,7 +136,7 @@ noneOfCodePoints("\u0061\u0062\u0063")
 
 ## String
 
-The string rule matches one specific string. It is created by calling the `string` function or by calling the `String::toRule` extension function.
+The string rule consumes one specific string. It is created by calling the `string` function or by calling the `String::toRule` extension function.
 
 ```Kotlin
 string("abc")
@@ -145,7 +145,7 @@ string("abc")
 
 ## String Ignore Case
 
-The string ignore case rule matches one specific string, ignoring the case of each individual character. It is created by calling the `ignoreCase` function or by calling the `String::toIgnoreCaseRule` extension function.
+The string ignore case rule consumes one specific string, ignoring the case of each individual character. It is created by calling the `ignoreCase` function or by calling the `String::toIgnoreCaseRule` extension function.
 
 ```Kotlin
 ignoreCase("abc")
@@ -154,7 +154,7 @@ ignoreCase("abc")
 
 ## Regular Expression (Regex)
 
-The regular expression rule matches a given regular expression.
+The regular expression rule consumes a string that matches a given regular expression.
 See the [java.util.regex.Pattern](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html) documentation for detail.
 It is created by calling the `regex` function or by calling the `String::toRegexRule` extension function.
 
@@ -165,7 +165,7 @@ regex("[abc]{3}")
 
 ## Strings
 
-The strings rule matches one string from a collection of strings. It is created by calling one of the overloaded `strings` functions.
+The strings rule consumes one string from a collection of strings. It is created by calling one of the overloaded `strings` functions.
 
 ```Kotlin
 strings(listOf("abc", "def", "xyz"))
@@ -174,7 +174,7 @@ strings("abc", "def", "xyz")
 
 ## Strings Ignore Case
 
-The strings ignore case rule matches one string from a collection of strings, ignoring the case of each individual character. It is created by calling one of the overloaded `ignoreCase` functions.
+The strings ignore case rule consumes one string from a collection of strings, ignoring the case of each individual character. It is created by calling one of the overloaded `ignoreCase` functions.
 
 ```Kotlin
 ignoreCase(listOf("abc", "def", "xyz"))
@@ -183,7 +183,7 @@ ignoreCase("abc", "def", "xyz")
 
 ## ASCII
 
-The ASCII rule matches one ASCII character. It is created by calling the `ascii` function.
+The ASCII rule consumes one ASCII character. It is created by calling the `ascii` function.
 
 ```Kotlin
 ascii()
@@ -191,7 +191,7 @@ ascii()
 
 ## Basic Multilingual Plane (BMP)
 
-The BMP rule matches one BMP character. See [Plane (Unicode)](https://en.wikipedia.org/wiki/Plane_(Unicode)) for detail. It is created by calling the `bmp` function.
+The BMP rule consumes one BMP character. See [Plane (Unicode)](https://en.wikipedia.org/wiki/Plane_(Unicode)) for detail. It is created by calling the `bmp` function.
 
 ```Kotlin
 bmp()
@@ -199,7 +199,7 @@ bmp()
 
 ## Digit
 
-The digit rule matches one digit character. It is created by calling the `digit` function.
+The digit rule consumes one digit character. It is created by calling the `digit` function.
 
 ```Kotlin
 digit()
@@ -207,7 +207,7 @@ digit()
 
 ## Java Identifier Start
 
-The Java identifier start rule matches one character which is valid to be the first character of a Java identifier.
+The Java identifier start rule consumes one character which is valid to be the first character of a Java identifier.
 See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
 It is created by calling the `javaIdentifierStart` function.
 
@@ -217,7 +217,7 @@ javaIdentifierStart()
 
 ## Java Identifier Part
 
-The Java identifier part rule matches one character which is valid to be part of a Java identifier, other than the first character.
+The Java identifier part rule consumes one character which is valid to be part of a Java identifier, other than the first character.
 See [java.util.Character::isJavaIdentifierPart(int)] (https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
 It is created by calling the `javaIdentifierPart` function.
 
@@ -227,7 +227,7 @@ javaIdentifierPart()
 
 ## Letter
 
-The letter rule matches one letter character. It is created by calling the `letter` function.
+The letter rule consumes one letter character. It is created by calling the `letter` function.
 
 ```Kotlin
 letter()
@@ -235,7 +235,7 @@ letter()
 
 ## Letter or Digit
 
-The letter or digit rule matches one letter or one digit character. It is created by calling the `letterOrDigit` function.
+The letter or digit rule consumes one letter or one digit character. It is created by calling the `letterOrDigit` function.
 
 ```Kotlin
 letterOrDigit()
@@ -243,7 +243,7 @@ letterOrDigit()
 
 ## Printable
 
-The printable or digit rule matches one printable character. It is created by calling the `printable` function.
+The printable rule consumes one printable character. It is created by calling the `printable` function.
 
 ```Kotlin
 printable()
@@ -251,7 +251,7 @@ printable()
 
 ## Space Character
 
-The space character rule matches one space character. It is created by calling the `spaceChar` function.
+The space character rule consumes one space character. It is created by calling the `spaceChar` function.
 
 ```Kotlin
 spaceChar()
@@ -259,7 +259,7 @@ spaceChar()
 
 ## Whitespace
 
-The whitespace rule matches one whitespace character. It is created by calling the `whitespace` function.
+The whitespace rule consumes one whitespace character. It is created by calling the `whitespace` function.
 
 ```Kotlin
 whitespace()
@@ -267,7 +267,7 @@ whitespace()
 
 ## Whitespace
 
-The whitespace rule matches one whitespace character. It is created by calling the `whitespace` function.
+The whitespace rule consumes one whitespace character. It is created by calling the `whitespace` function.
 
 ```Kotlin
 whitespace()
@@ -275,7 +275,7 @@ whitespace()
 
 ## Carriage Return
 
-The carriage return rule exactly matches the `\r` character. It is created by calling the `cr` function.
+The carriage return rule consumes the `\r` character. It is created by calling the `cr` function.
 
 ```Kotlin
 cr()
@@ -283,7 +283,7 @@ cr()
 
 ## Line Feed
 
-The line feed rule exactly matches the `\n` character. It is created by calling the `lf` function.
+The line feed rule exactly consumes the `\n` character. It is created by calling the `lf` function.
 
 ```Kotlin
 lf()
@@ -291,7 +291,7 @@ lf()
 
 ## Carriage Return Line Feed
 
-The carriage return line feed rule exactly matches the `\r` character followed by the `\n` character. It is created by calling the `crlf` function.
+The carriage return line feed rule consumes the `\r` character followed by the `\n` character. It is created by calling the `crlf` function.
 
 ```Kotlin
 crlf()
