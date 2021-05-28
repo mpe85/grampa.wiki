@@ -7,8 +7,8 @@ repeat(rule, n = 3)
 repeat(rule, min = 3, max = 5)
 3 * rule
 (3..5) * rule
-min(3) * rule
-max(5) * rule
+min(3) * rule // max is unbounded
+max(5) * rule // min is 0
 range(min = 3, max = 5) * rule
 range(min = 3) * rule // unbounded
 ```
