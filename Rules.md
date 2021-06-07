@@ -22,7 +22,7 @@ choice(rule1, rule2, rule3)
 choice(listOf((rule1, rule2, rule3))
 rule1 or rule2 or rule3
 ```
-Note that `or` function can generate only a choice rule with exactly two child rules, namely with its left and its right operand. This means for example `rule1 or rule2 or rule3` is equivalent to `choice(choice(rule1, rule2), rule3)`.
+Note that the `or` function can generate only a choice rule with exactly two child rules, namely with its left and its right operand. This means for example `rule1 or rule2 or rule3` is equivalent to `choice(choice(rule1, rule2), rule3)`.
 
 ## Optional
 
