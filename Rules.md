@@ -101,31 +101,6 @@ conditional({ ctx -> booleanExpression }, thenRule, elseRule)
 conditional({ ctx -> booleanExpression }, thenRule)
 ```
 
-## Action
-
-The action rule runs a code block and succeeds if that block returns `true`, otherwise it fails.
-It is also possible to create a skippable action, which will not run its code block if it is part (child) of a test rule.
-An action rule may be created by calling the `action` or `skippableAction` function, or by calling the `((RuleContext<T>) -> Boolean)::toActionRule` or `Action::toRule` extension function.
-
-```Kotlin
-action { ctx -> doSomething() }
-skippableAction { ctx -> doSomething() }
-{ ctx: RuleContext<T> -> doSomething() }.toActionRule(skippable)
-Action<T> { ctx -> doSomething() }.toRule(skippable)
-```
-
-## Command
-
-The command rule is a special action rule that always succeeds no matter what its code block returns.
-A command rule may be created by calling the `command` or `skippableCommand` function, or by calling the `((RuleContext<T>) -> Unit)::toCommandRule` or `Command::toRule` extension function.
-
-```Kotlin
-command { ctx -> doSomething() }
-skippableCommand { ctx -> doSomething() }
-{ ctx: RuleContext<T> -> doSomething() }.toCommandRule(skippable)
-Command<T> { ctx -> doSomething() }.toRule(skippable)
-```
-
 # Terminal Rules
 
 ## Empty
@@ -415,4 +390,98 @@ The carriage return line feed rule consumes the `\r` character followed by the `
 
 ```Kotlin
 crlf()
+```
+
+# Action Rules
+
+## Action
+
+The action rule runs an arbitrary code block and succeeds if that block returns `true`, otherwise it fails.
+It is also possible to create a skippable action, which will not run its code block if it is part (child) of a test rule.
+An action rule may be created by calling the `action` or `skippableAction` function, or by calling the `((RuleContext<T>) -> Boolean)::toActionRule` or `Action::toRule` extension function.
+
+```Kotlin
+action { ctx -> doSomething() }
+skippableAction { ctx -> doSomething() }
+{ ctx: RuleContext<T> -> doSomething() }.toActionRule(skippable)
+Action<T> { ctx -> doSomething() }.toRule(skippable)
+```
+
+### Action helper functions
+
+#### Pop
+
+```Kotlin
+val value = pop(ctx)
+val value = pop(3, ctx)
+```
+
+#### Poke
+
+```Kotlin
+val oldValue = poke(ctx, newValue)
+val oldValue = poke(3, ctx, newValue)
+```
+
+#### Peek
+
+```Kotlin
+val value = peek(ctx)
+val value = peek(3, ctx)
+```
+
+## Command
+
+The command rule is a special action rule that always succeeds no matter what its code block returns.
+A command rule may be created by calling the `command` or `skippableCommand` function, or by calling the `((RuleContext<T>) -> Unit)::toCommandRule` or `Command::toRule` extension function.
+
+```Kotlin
+command { ctx -> doSomething() }
+skippableCommand { ctx -> doSomething() }
+{ ctx: RuleContext<T> -> doSomething() }.toCommandRule(skippable)
+Command<T> { ctx -> doSomething() }.toRule(skippable)
+```
+
+## Post
+
+```Kotlin
+post("event")
+post { ctx -> "event" }
+```
+
+## Pop
+
+```Kotlin
+pop()
+pop(3)
+```
+
+## Poke
+
+```Kotlin
+poke("value")
+poke(3, "value")
+poke { ctx -> "value" }
+poke(3) { ctx -> "value" }
+```
+
+## Push
+
+```Kotlin
+push("value")
+push(3, "value")
+push { ctx -> "value" }
+push(3) { ctx -> "value" }
+```
+
+## Dup
+
+```Kotlin
+dup()
+```
+
+## Swap
+
+```Kotlin
+swap()
 ```
