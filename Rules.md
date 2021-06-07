@@ -93,12 +93,19 @@ range(min = 3) * rule // unbounded
 
 ## Conditional
 
+The conditional rule executes its `thenRule` if its condition evaluates to `true`, otherwise it executes its `elseRule`. Note that the `elseRule` is optional, in this case the conditional rule executes nothing and succeeds if its condition evaluates to `false`.
+A conditional rule may be created by calling one of the overloaded `conditional` functions.
+
 ```Kotlin
 conditional({ ctx -> booleanExpression }, thenRule, elseRule)
 conditional({ ctx -> booleanExpression }, thenRule)
 ```
 
 ## Action
+
+The action rule runs a code block and succeeds if that block returns `true`, otherwise it fails.
+It is also possible to create a skippable action, which will not run its code block if it is part (child) of a test rule.
+An action rule may be created by calling the `action` or `skippableAction` function, or by calling the `((RuleContext<T>) -> Boolean)::toActionRule` or `Action::toRule` extension function.
 
 ```Kotlin
 action { ctx -> doSomething() }
@@ -108,6 +115,9 @@ Action<T> { ctx -> doSomething() }.toRule(skippable)
 ```
 
 ## Command
+
+The command rule is a special action rule that always succeeds no matter what its code block returns.
+A command rule may be created by calling the `command` or `skippableCommand` function, or by calling the `((RuleContext<T>) -> Unit)::toCommandRule` or `Command::toRule` extension function.
 
 ```Kotlin
 command { ctx -> doSomething() }
