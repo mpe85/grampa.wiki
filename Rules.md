@@ -336,7 +336,7 @@ javaIdentifierStart()
 ## Java Identifier Part
 
 The Java identifier part rule consumes one character which is valid to be part of a Java identifier, other than the first character.
-See [java.util.Character::isJavaIdentifierPart(int)] (https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
+See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
 It is created by calling the `javaIdentifierPart` function.
 
 ```Kotlin
