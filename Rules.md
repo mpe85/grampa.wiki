@@ -68,7 +68,7 @@ rule.toTest()
 ## Test Not (aka Not-Predicate)
 
 The test-not rule has exactly one child rule. It invokes that child rule, and succeeds if the child rule fails and fails if the child rule succeeds. In both cases the test-not rule never consumes any input, i.e. after the child rule has been executed the parser context is reset to its prior state.
-A test-not rule may be createdeusing the `testNot` function or alternatively by calling the extension function `Rule::toTestNot` on a rule object.
+A test-not rule may be created using the `testNot` function or alternatively by calling the extension function `Rule::toTestNot` on a rule object.
 
 ```Kotlin
 testNot(rule)
