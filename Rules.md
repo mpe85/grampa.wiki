@@ -15,7 +15,7 @@ Note that both the `and` function and the `plus` function can generate only a se
 ## Ordered Choice
 
 The choice rule calls its child rules one by one until one child rule succeeds. This means that if a choice rule has multiple child rules that are successful, then the first successful rule is chosen. Only if all child rules fail, the choice rule fails. A choice rule without any child rules always succeeds.
-A choice rule may be constructed by calling one of the overloaded `Rule::choice` functions, or the infix function `Rule::or`.
+A choice rule may be constructed by calling one of the overloaded `choice` functions, or the infix function `Rule::or`.
 
 ```Kotlin
 choice(rule1, rule2, rule3)
