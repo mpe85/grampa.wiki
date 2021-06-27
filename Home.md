@@ -7,7 +7,7 @@ Grampa is a further development of the popular [parboiled v1](https://github.com
 Unlike the aforementioned libraries, Grampa tries to keep the necessary byte-code manipulations as low as possible and easy to understand, so that a high code quality and maintainability is given. Its goal is also to be easy to integrate, which is achieved, among other things, by not having a code generation phase.
 
 # How Grampa works
-To define a grammar one simply has to extend the class `AbstractGrammar`. In this class each function corresponds to a production rule of the PEG.
+To define a grammar one simply has to extend the class `AbstractGrammar`. In this class each function corresponds to a parsing rule of the PEG.
 
 ```kotlin
 open class MyGrammar : AbstractGrammar<Unit>() {
