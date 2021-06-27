@@ -55,9 +55,9 @@ oneOrMore(rule)
 min(1) * rule
 ```
 
-## Test (aka And-Predicate)
+## Test
 
-The test rule has exactly one child rule. It invokes that child rule, and succeeds if the child rule succeeds and fails if the child rule fails. In both cases the test rule never consumes any input, i.e. after the child rule has been executed the parser context is reset to its prior state.
+The test rule (aka And-Predicate) has exactly one child rule. It invokes that child rule, and succeeds if the child rule succeeds and fails if the child rule fails. In both cases the test rule never consumes any input, i.e. after the child rule has been executed the parser context is reset to its prior state.
 A test rule may be created using the `test` function or alternatively by calling the extension function `Rule::toTest` on a rule object.
 
 ```Kotlin
@@ -65,9 +65,9 @@ test(rule)
 rule.toTest()
 ```
 
-## Test Not (aka Not-Predicate)
+## Test Not
 
-The test-not rule has exactly one child rule. It invokes that child rule, and succeeds if the child rule fails and fails if the child rule succeeds. In both cases the test-not rule never consumes any input, i.e. after the child rule has been executed the parser context is reset to its prior state.
+The test-not rule (aka Not-Predicate) has exactly one child rule. It invokes that child rule, and succeeds if the child rule fails and fails if the child rule succeeds. In both cases the test-not rule never consumes any input, i.e. after the child rule has been executed the parser context is reset to its prior state.
 A test-not rule may be created using the `testNot` function or alternatively by calling the extension function `Rule::toTestNot` on a rule object.
 
 ```Kotlin
