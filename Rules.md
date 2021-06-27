@@ -444,12 +444,20 @@ Command<T> { ctx -> doSomething() }.toRule(skippable)
 
 ## Post
 
+The post rule is a special command that posts an event (i.e. an object of type `Any`) to the event bus.
+A post rule may be created by calling one of the overloaded `post` functions.
+
 ```Kotlin
 post("event")
 post { ctx -> "event" }
 ```
 
+Note that it is possible to specify the event directly (i.e. the event is created at grammar compile-time) or to specify a supplier function that return the event while the post rule is running (i.e. the event is created at parser run-time). 
+
 ## Pop
+
+The pop rule is a special command that pops an element from the parser stack.
+A pop rule may be created by calling one of the overloaded `pop` functions.
 
 ```Kotlin
 pop()
@@ -458,6 +466,9 @@ pop(3)
 
 ## Poke
 
+The poke rule is a special command that pokes (replaces) an element on the parser stack.
+A poke rule may be created by calling one of the overloaded `poke` functions.
+
 ```Kotlin
 poke("value")
 poke(3, "value")
@@ -465,7 +476,12 @@ poke { ctx -> "value" }
 poke(3) { ctx -> "value" }
 ```
 
+Note that it is possible to specify the replacement element directly (i.e. the element is created at grammar compile-time) or to specify a supplier function that returns the replacement element while the poke rule is running (i.e. the element is created at parser run-time). 
+
 ## Push
+
+The push rule is a special command that pushes an element on the parser stack.
+A push rule may be created by calling one of the overloaded `push` functions.
 
 ```Kotlin
 push("value")
@@ -474,13 +490,21 @@ push { ctx -> "value" }
 push(3) { ctx -> "value" }
 ```
 
+Note that it is possible to specify the element directly (i.e. the element is created at grammar compile-time) or to specify a supplier function that returns the element while the poke rule is running (i.e. the element is created at parser run-time). 
+
 ## Dup
+
+The dup rule is a special command that duplicates the element that is on top of the parser stack.
+A dup rule may be created by calling the `dup` function.
 
 ```Kotlin
 dup()
 ```
 
 ## Swap
+
+The swap rule is a special command that swaps the two elements that are on top of the parser stack.
+A swap rule may be created by calling the `swap` function.
 
 ```Kotlin
 swap()
