@@ -3,7 +3,7 @@ Grampa is a library for Kotlin that allows to quickly and easily create a parser
 The special thing about it is that no pre-processing phases like code generation are necessary, because the grammar can be defined directly in the form of Kotlin functions. This means that no external DSL needs to be learned and each IDE that can handle Kotlin code is supported.
 
 # Why Grampa was made
-Grampa is a further development of the popular [parboiled v1)](https://github.com/sirthias/parboiled) library and its fork [grappa](https://github.com/fge/grappa), which has not been maintained since around 2016.
+Grampa is a further development of the popular [parboiled v1](https://github.com/sirthias/parboiled) library and its fork [grappa](https://github.com/fge/grappa), which has not been maintained since around 2016.
 Unlike the aforementioned libraries, Grampa tries to keep the necessary byte-code manipulations as low as possible and easy to understand, so that a high code quality and maintainability is given. Its goal is also to be easy to integrate, which is achieved, among other things, by not having a code generation phase.
 
 # How Grampa works
