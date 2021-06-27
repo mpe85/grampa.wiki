@@ -1,5 +1,5 @@
 # What Grampa is
-Grampa is a library for Kotlin that allows to quickly and easily create a parser that can process input on bases of [parsing expression grammers](https://en.wikipedia.org/wiki/Parsing_expression_grammar) (PEG).
+Grampa is a library for Kotlin that allows to quickly and easily create a parser that can process input on bases of [parsing expression grammars](https://en.wikipedia.org/wiki/Parsing_expression_grammar) (PEG).
 The special thing about it is that no pre-processing phases like code generation are necessary, because the grammar can be defined directly in the form of Kotlin functions. This means that no external DSL needs to be learned and each IDE that can handle Kotlin code is supported.
 
 # Why Grampa was made
