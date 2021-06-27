@@ -11,6 +11,7 @@ If you are interested in the theoretical background, I recommend reading the [Wi
 ## 1. A finite set N of nonterminal symbols
 
 These symbols correspond to the [Non-Terminal Rules](https://github.com/mpe85/grampa/wiki/Rules#non-terminal-rules) of Grampa.
+A characteristic of the associated Grampa rule functions is that they accept one or more other Grampa rule as parameters. 
 
 | PEG operator  | Grampa rule |
 | ------------- | ----------- |
@@ -25,6 +26,7 @@ These symbols correspond to the [Non-Terminal Rules](https://github.com/mpe85/gr
 ## 2. A finite set Σ of terminal symbols that is disjoint from N
 
 These symbols correspond to the [Terminal Rules](https://github.com/mpe85/grampa/wiki/Rules#terminal-rules) of Grampa.
+A characteristic of the associated rule functions is that they do not accept other rules as parameters, i.e. they are parameterless or accept  other parameters (e.g. characters or string).
 
 ## 3. A finite set P of parsing rules
 
@@ -35,4 +37,4 @@ Each parsing rule in P has the form *A ← e*:
 
 ## 4. An expression e<sub>S</sub> termed the starting expression
 
-In Grampa the start expression is provided by the `start` function that must be implemented by each grammar.
+In Grampa the start expression is provided by the parameterless `start` function that must be implemented by each grammar.
