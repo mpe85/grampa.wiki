@@ -411,6 +411,8 @@ Action<T> { ctx -> doSomething() }.toRule(skippable)
 
 #### Pop
 
+Pops an element from the parser stack.
+
 ```kotlin
 val value = pop(ctx)
 val value = pop(3, ctx)
@@ -418,12 +420,16 @@ val value = pop(3, ctx)
 
 #### Poke
 
+Pokes (replaces) an element on the parser stack.
+
 ```kotlin
 val oldValue = poke(ctx, newValue)
 val oldValue = poke(3, ctx, newValue)
 ```
 
 #### Peek
+
+Peek an element from the parser stack (without removing it).
 
 ```kotlin
 val value = peek(ctx)
