@@ -27,3 +27,8 @@ In the last step the parser can be executed specifying the previously generated 
 val myParser: Parser<Unit> = Parser(myGrammar)
 val result: ParseResult<Unit> = myParser.run("abc")
 ```
+
+# Examples
+
+* A calculator that evaluates simple mathmatical expressions: [examples/calculator](https://github.com/mpe85/grampa/tree/master/examples/calculator)
+* A Json parser that creates a tree representation out of a Json: [examples/json](https://github.com/mpe85/grampa/tree/master/examples/json)
