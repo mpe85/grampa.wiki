@@ -5,6 +5,7 @@
   * [Non-Terminal Rules][non-terminal-rules]
   * [Terminal Rules][terminal-rules]
   * [Action Rules][action-rules]
+* [Parser Stack][stack]
 * [Parse Event Listener][listener]
 
 [home]: https://github.com/mpe85/grampa/wiki/Home
@@ -13,4 +14,5 @@
 [non-terminal-rules]: https://github.com/mpe85/grampa/wiki/Rules#non-terminal-rules
 [terminal-rules]: https://github.com/mpe85/grampa/wiki/Rules#terminal-rules
 [action-rules]: https://github.com/mpe85/grampa/wiki/Rules#action-rules
+[stack]: https://github.com/mpe85/grampa/wiki/Parser-Stack
 [listener]: https://github.com/mpe85/grampa/wiki/Parse-Event-Listener
