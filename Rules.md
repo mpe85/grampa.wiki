@@ -258,7 +258,7 @@ ignoreCase("abc")
 ## Regular Expression (Regex)
 
 The regular expression rule consumes a string that matches a given regular expression.
-See the [java.util.regex.Pattern](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/regex/Pattern.html) documentation for detail.
+See the [java.util.regex.Pattern](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/regex/Pattern.html) documentation for detail.
 It is created by calling the `regex` function or by calling the `String::toRegexRule` extension function.
 
 ```kotlin
@@ -311,7 +311,7 @@ digit()
 ## Java Identifier Start
 
 The Java identifier start rule consumes one character which is valid to be the first character of a Java identifier.
-See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
+See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
 It is created by calling the `javaIdentifierStart` function.
 
 ```kotlin
@@ -321,7 +321,7 @@ javaIdentifierStart()
 ## Java Identifier Part
 
 The Java identifier part rule consumes one character which is valid to be part of a Java identifier, other than the first character.
-See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
+See [java.util.Character::isJavaIdentifierPart(int)](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Character.html#isJavaIdentifierPart(int)) for detail.
 It is created by calling the `javaIdentifierPart` function.
 
 ```kotlin
