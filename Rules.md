@@ -458,7 +458,7 @@ post("event")
 post { ctx -> "event" }
 ```
 
-Note that it is possible to specify the event directly (i.e. the event is created at grammar compile-time) or to specify a supplier function that return the event while the post rule is running (i.e. the event is created at parser run-time). 
+Note that it is possible to specify the event directly (i.e. the event is created at grammar compile-time) or to specify a supplier function that returns the event while the post rule is running (i.e. the event is created at parser run-time). 
 
 ## Pop
 
