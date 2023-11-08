@@ -329,6 +329,14 @@ It is created by calling the `javaIdentifierPart` function.
 javaIdentifierPart()
 ```
 
+## Legal
+
+The legal rule consumes one legal Unicode code point. It is created by calling the `legal` function.
+
+```kotlin
+legal()
+```
+
 ## Letter
 
 The letter rule consumes one letter character. It is created by calling the `letter` function.
