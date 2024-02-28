@@ -27,7 +27,7 @@ val myParser = Parser(/* ... */).apply {
 }
 ```
 
-# Predefined events
+# Predefined Events
 
 ## Before Parse
 
