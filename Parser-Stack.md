@@ -20,6 +20,6 @@ open class IntegerAdderGrammar : AbstractGrammar<Int>() {
 
 In the example above the `integer` rule pushes the parsed `Int` value on the stack. The `expression` rule pops two `Int`s for each partial addition from the stack and pushes the result back to the stack, leaving one `Int` on the stack after all additions are processed. At the end of the parser run, there will be one `Int` value on the stack.
 
-In [examples/calculator](https://github.com/mpe85/grampa/tree/master/examples/calculator) there is a more extensive example of how to use the parser stack in an interpreter-like manner.
+In [examples/calculator](https://github.com/mpe85/grampa/tree/main/examples/calculator) there is a more extensive example of how to use the parser stack in an interpreter-like manner.
 
-In [examples/json](https://github.com/mpe85/grampa/tree/master/examples/json) you can find an example that puts a tree structure (i.e. a tree representation of a Json) onto the stack. 
+In [examples/json](https://github.com/mpe85/grampa/tree/main/examples/json) you can find an example that puts a tree structure (i.e. a tree representation of a Json) onto the stack. 
