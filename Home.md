@@ -30,5 +30,5 @@ val result: ParseResult<Unit> = myParser.run("abc")
 
 # Examples
 
-* A calculator that evaluates simple mathmatical expressions: [examples/calculator](https://github.com/mpe85/grampa/tree/master/examples/calculator)
-* A Json parser that creates a tree representation out of a Json: [examples/json](https://github.com/mpe85/grampa/tree/master/examples/json)
+* A calculator that evaluates simple mathmatical expressions: [examples/calculator](https://github.com/mpe85/grampa/tree/main/examples/calculator)
+* A Json parser that creates a tree representation out of a Json: [examples/json](https://github.com/mpe85/grampa/tree/main/examples/json)
