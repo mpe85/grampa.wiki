@@ -147,10 +147,10 @@ char('a')
 
 ## Character Ignore Case
 
-The character ignore case rule consumes one specific character, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Char::toIgnoreCaseRule` extension function.
+The character ignore case rule consumes one specific character, ignoring its case. It is created either by calling the `charIgnoreCase` function or by calling the `Char::toIgnoreCaseRule` extension function.
 
 ```kotlin
-ignoreCase('a')
+charIgnoreCase('a')
 'a'.toIgnoreCaseRule()
 ```
 
@@ -202,10 +202,10 @@ codePoint(97)
 
 ## Code Point Ignore Case
 
-The code point ignore case rule consumes one specific code point, ignoring its case. It is created either by calling the `ignoreCase` function or by calling the `Int::toIgnoreCaseRule` extension function.
+The code point ignore case rule consumes one specific code point, ignoring its case. It is created either by calling the `codePointIgnoreCase` function or by calling the `Int::toIgnoreCaseRule` extension function.
 
 ```kotlin
-ignoreCase(97)
+codePointIgnoreCase(97)
 97.toIgnoreCaseRule()
 ```
 
@@ -249,10 +249,10 @@ string("abc")
 
 ## String Ignore Case
 
-The string ignore case rule consumes one specific string, ignoring the case of each individual character. It is created by calling the `ignoreCase` function or by calling the `String::toIgnoreCaseRule` extension function.
+The string ignore case rule consumes one specific string, ignoring the case of each individual character. It is created by calling the `stringIgnoreCase` function or by calling the `String::toIgnoreCaseRule` extension function.
 
 ```kotlin
-ignoreCase("abc")
+stringIgnoreCase("abc")
 "abc".toIgnoreCaseRule()
 ```
 
@@ -278,11 +278,11 @@ strings("abc", "def", "xyz")
 
 ## Strings Ignore Case
 
-The strings ignore case rule consumes one string from a collection of strings, ignoring the case of each individual character. It is created by calling one of the overloaded `ignoreCase` functions.
+The strings ignore case rule consumes one string from a collection of strings, ignoring the case of each individual character. It is created by calling one of the overloaded `stringsIgnoreCase` functions.
 
 ```kotlin
-ignoreCase(listOf("abc", "def", "xyz"))
-ignoreCase("abc", "def", "xyz")
+stringsIgnoreCase(listOf("abc", "def", "xyz"))
+stringsIgnoreCase("abc", "def", "xyz")
 ```
 
 ## ASCII
