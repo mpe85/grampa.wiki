@@ -211,7 +211,7 @@ codePointIgnoreCase(97)
 
 ## Code Point Range
 
-The code point range rule consumes exactly one codde point from a range of code points. It is created either by calling the `codePointRange` function or by calling the `IntRange::toRule` extension function.
+The code point range rule consumes exactly one code point from a range of code points. It is created either by calling the `codePointRange` function or by calling the `IntRange::toRule` extension function.
 
 ```kotlin
 codePointRange(97, 122)
