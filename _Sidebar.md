@@ -7,6 +7,7 @@
   * [Action Rules][action-rules]
 * [Parser Stack][stack]
 * [Parse Event Listener][listener]
+* [Thread-Safety][thread-safety]
 
 [home]: https://github.com/mpe85/grampa/wiki/Home
 [peg]: https://github.com/mpe85/grampa/wiki/PEG
@@ -16,3 +17,4 @@
 [action-rules]: https://github.com/mpe85/grampa/wiki/Rules#action-rules
 [stack]: https://github.com/mpe85/grampa/wiki/Parser-Stack
 [listener]: https://github.com/mpe85/grampa/wiki/Parse-Event-Listener
+[thread-safety]: https://github.com/mpe85/grampa/wiki/Thread-Safety
